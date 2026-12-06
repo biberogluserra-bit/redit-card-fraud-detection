@@ -2,6 +2,10 @@
 
 Sevim Serra Biberoğlu · Uygulamalı Yapay Zekâ Final Projesi
 
+## Sunum
+
+ABR_Enerji_Tahmini_Sunum.pptx yüz yüze teslim için 13 slaytlık sunumdur. Her slaydın konuşma metni PowerPoint'te slaytın altındaki Notlar bölümündedir.
+
 ## Gösterim
 
 ZIP dosyasını bir klasöre çıkartın. ABR_Enerji_Tahmini.html dosyasını tarayıcıda açın. Arayüz mevcut sonuçlarla çevrimdışı çalışır. İlk test gününün 8. saatinde modeli değiştirerek gerçek tüketimi ve tahminleri karşılaştırabilirsiniz.
@@ -16,6 +20,14 @@ Python 3.12 ve Node.js kurulu olmalı. Klasörde bir terminal açın. Windows ü
     python takvim_deneyi.py
 
 deneyi_calistir.py ham ABR_2019.csv dosyasından dört model ve önceki saat referansını çalıştırır. NumPy LSTM ve en küçük kareler tahmini için, Node.js özgün ağaç algoritmaları için kullanılır. Node için ek paket kurulumu gerekmez. istatistik_analizi.py, deneyi_calistir.py çıktısını okuduğu için ondan sonra çalıştırılmalıdır. Referans çalışma ortamı sonuclar/ortam.txt dosyasında kayıtlıdır.
+
+## Kurulumu doğrulama
+
+Windows'ta en kolay yol KONTROL_ET.bat dosyasına çift tıklamaktır (Python 3.12 ve Node.js kurulu olmalı). Komut satırından ise:
+
+    python windows_kontrol.py
+
+Betik sürümleri kontrol eder, teslim edilen sonuçları sonuclar_teslim klasörüne yedekler, dört betiği sırayla çalıştırır, yeni CSV dosyalarını yedekle karşılaştırır ve sonucu kontrol_raporu.txt dosyasına yazar.
 
 ## Deney ve sonuç dosyaları
 

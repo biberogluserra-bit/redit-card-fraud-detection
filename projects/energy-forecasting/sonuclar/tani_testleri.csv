@@ -1,0 +1,6 @@
+﻿test,ayar,istatistik,p_degeri,gecikme,kritik_deger_5,aciklama
+ADF,sabit,-3.556554010325532,0.0066480529893705245,33,-2.862015024116998,H0: birim kök var
+ADF,sabit + trend,-7.583302773977171,6.55289838330568e-10,33,-3.4112116375195605,H0: birim kök var
+KPSS,sabit,11.220311886936083,0.01,43,0.463,"H0: seri durağan (p tablo sınırında, gerçek değer daha küçük olabilir)"
+"Ljung-Box (AR(24) artıkları, model_df=24)","48 gecikme, sd=24",1498.7093343025144,3.856759739925482e-302,48,,H0: artıklar arasında otokorelasyon yok
+"Ljung-Box (AR(24) artıkları, model_df=24)","168 gecikme, sd=144",4604.943561148041,0.0,168,,H0: artıklar arasında otokorelasyon yok

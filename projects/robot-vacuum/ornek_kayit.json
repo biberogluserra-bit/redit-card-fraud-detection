@@ -1,0 +1,881 @@
+{
+  "ozet": {
+    "oda_sayisi": 12,
+    "sutun_sayisi": 4,
+    "baslangicta_kirli": 10,
+    "temizlenen": 10,
+    "kalan_kirli": 0,
+    "hareket_sayisi": 11,
+    "toplam_islem": 21,
+    "hedef_tamamlandi": true,
+    "planlama_suresi_saniye": 4.060100002334366e-05,
+    "yonerge_hesabi_4_n_2": 96,
+    "tam_ortam_durum_sayisi_n_2_ussu_n": 49152
+  },
+  "kayitlar": [
+    {
+      "sira": 0,
+      "eylem": "BAŞLANGIÇ",
+      "once": null,
+      "sonra": {
+        "oda": 1,
+        "odalar": [
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": null,
+      "aciklama": "Ortam oluşturuldu."
+    },
+    {
+      "sira": 1,
+      "eylem": "OTOMATİK TEMİZLİK",
+      "once": {
+        "oda": 1,
+        "odalar": [
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 1,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 1,
+      "aciklama": "1. oda: kirli → temiz."
+    },
+    {
+      "sira": 2,
+      "eylem": "AŞAĞI",
+      "once": {
+        "oda": 1,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 5,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 5,
+      "aciklama": "1. odadan 5. odaya hareket."
+    },
+    {
+      "sira": 3,
+      "eylem": "OTOMATİK TEMİZLİK",
+      "once": {
+        "oda": 5,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 5,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 5,
+      "aciklama": "5. oda: kirli → temiz."
+    },
+    {
+      "sira": 4,
+      "eylem": "SAĞ",
+      "once": {
+        "oda": 5,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 6,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 6,
+      "aciklama": "5. odadan 6. odaya hareket."
+    },
+    {
+      "sira": 5,
+      "eylem": "OTOMATİK TEMİZLİK",
+      "once": {
+        "oda": 6,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 6,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 6,
+      "aciklama": "6. oda: kirli → temiz."
+    },
+    {
+      "sira": 6,
+      "eylem": "YUKARI",
+      "once": {
+        "oda": 6,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 2,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 2,
+      "aciklama": "6. odadan 2. odaya hareket."
+    },
+    {
+      "sira": 7,
+      "eylem": "OTOMATİK TEMİZLİK",
+      "once": {
+        "oda": 2,
+        "odalar": [
+          "temiz",
+          "kirli",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 2,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 2,
+      "aciklama": "2. oda: kirli → temiz."
+    },
+    {
+      "sira": 8,
+      "eylem": "AŞAĞI",
+      "once": {
+        "oda": 2,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 6,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 10,
+      "aciklama": "2. odadan 6. odaya hareket."
+    },
+    {
+      "sira": 9,
+      "eylem": "AŞAĞI",
+      "once": {
+        "oda": 6,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 10,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 10,
+      "aciklama": "6. odadan 10. odaya hareket."
+    },
+    {
+      "sira": 10,
+      "eylem": "OTOMATİK TEMİZLİK",
+      "once": {
+        "oda": 10,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "kirli",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 10,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 10,
+      "aciklama": "10. oda: kirli → temiz."
+    },
+    {
+      "sira": 11,
+      "eylem": "SAĞ",
+      "once": {
+        "oda": 10,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 11,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 11,
+      "aciklama": "10. odadan 11. odaya hareket."
+    },
+    {
+      "sira": 12,
+      "eylem": "OTOMATİK TEMİZLİK",
+      "once": {
+        "oda": 11,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 11,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 11,
+      "aciklama": "11. oda: kirli → temiz."
+    },
+    {
+      "sira": 13,
+      "eylem": "YUKARI",
+      "once": {
+        "oda": 11,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 7,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 7,
+      "aciklama": "11. odadan 7. odaya hareket."
+    },
+    {
+      "sira": 14,
+      "eylem": "OTOMATİK TEMİZLİK",
+      "once": {
+        "oda": 7,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "kirli",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 7,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 7,
+      "aciklama": "7. oda: kirli → temiz."
+    },
+    {
+      "sira": 15,
+      "eylem": "SAĞ",
+      "once": {
+        "oda": 7,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 8,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 8,
+      "aciklama": "7. odadan 8. odaya hareket."
+    },
+    {
+      "sira": 16,
+      "eylem": "OTOMATİK TEMİZLİK",
+      "once": {
+        "oda": 8,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 8,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 8,
+      "aciklama": "8. oda: kirli → temiz."
+    },
+    {
+      "sira": 17,
+      "eylem": "YUKARI",
+      "once": {
+        "oda": 8,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 4,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 4,
+      "aciklama": "8. odadan 4. odaya hareket."
+    },
+    {
+      "sira": 18,
+      "eylem": "OTOMATİK TEMİZLİK",
+      "once": {
+        "oda": 4,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 4,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 4,
+      "aciklama": "4. oda: kirli → temiz."
+    },
+    {
+      "sira": 19,
+      "eylem": "AŞAĞI",
+      "once": {
+        "oda": 4,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 8,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 12,
+      "aciklama": "4. odadan 8. odaya hareket."
+    },
+    {
+      "sira": 20,
+      "eylem": "AŞAĞI",
+      "once": {
+        "oda": 8,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 12,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "hedef_oda": 12,
+      "aciklama": "8. odadan 12. odaya hareket."
+    },
+    {
+      "sira": 21,
+      "eylem": "OTOMATİK TEMİZLİK",
+      "once": {
+        "oda": 12,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "kirli"
+        ]
+      },
+      "sonra": {
+        "oda": 12,
+        "odalar": [
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz",
+          "temiz"
+        ]
+      },
+      "hedef_oda": 12,
+      "aciklama": "12. oda: kirli → temiz."
+    }
+  ]
+}

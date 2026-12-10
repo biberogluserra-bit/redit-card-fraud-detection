@@ -1,0 +1,9 @@
+﻿olcek,deterministik,H0,iz_istatistigi,kritik_5,H0_red_5
+log,sabit,r <= 0,25.20517797675939,15.4943,True
+log,sabit,r <= 1,2.2027998847959482,3.8415,False
+log,sabit+trend,r <= 0,17.351776878499855,18.3985,False
+log,sabit+trend,r <= 1,0.14713769559021145,3.8415,False
+düzey,sabit,r <= 0,7.338095849972756,15.4943,False
+düzey,sabit,r <= 1,3.4289621017287857,3.8415,False
+düzey,sabit+trend,r <= 0,9.307160477819075,18.3985,False
+düzey,sabit+trend,r <= 1,3.0323308020482056,3.8415,False

@@ -1,0 +1,44 @@
+KODU ANLAMAK — SERRA İÇİN ÇALIŞMA NOTU
+
+Önce öğrendiğimiz kodda robot hep sağa ilerliyordu. Bu sürümde odalar satır
+ve sütunlara yerleşiyor; robot hedef seçip uygun yolu planlıyor.
+
+1. RobotModel: Simülasyonun mantığı. Ekran olmasa da çalışabilir.
+   n: oda sayısı. pos: robotun 0'dan başlayan konumu.
+   dirty: True kirli, False temiz. Eski koddaki yazı listesi yerine mantıksal değerler.
+   Ekranda oda numarası pos + 1 olarak gösterilir.
+
+2. neighbors: Bir odadan hangi komşulara geçilebileceğini hesaplar.
+   Kenardan dışarı çıkmayı ve satır sonundan yanlışlıkla sonraki satıra atlamayı engeller.
+
+3. make_plan: BFS ile en yakın kirli odaya yol bulur.
+   queue araştırılacak odaları sırada tutar; parent her odaya nereden gelindiğini saklar.
+   Hedef bulununca geriye doğru gidilerek hareket listesi çıkarılır.
+
+4. step: Tek bir gerçek işlem yapar: temizlik veya bir komşuya hareket.
+   Planlama sırasında hayal edilen hareketler sayaçta gerçek hareket olarak sayılmaz.
+
+5. done: Bütün odalar temiz mi? Hedef kontrolü budur.
+   'not any(self.dirty)' = listede hiç True (kirli oda) kalmadı mı?
+
+6. logs: Önceki durum, yapılan eylem ve yeni durum kayıtları.
+   export bu kayıtları JSON veya CSV dosyasına yazar.
+
+7. RobotApp: Tkinter ile kutuları, düğmeleri, sayaçları gösterir.
+   Model karar verir; arayüz bu kararların sonucunu gösterir.
+
+8. root.after: Bir sonraki adımı gecikmeyle çalıştırır.
+   Böylece animasyon sırasında düğmeler yanıt vermeye devam eder.
+
+HOCA SORARSA KENDİ CÜMLELERİNLE AÇIKLA
+• Hedef nedir? Bütün odaların temiz olması.
+• Robot neyi biliyor? Konumunu, oda bağlantılarını ve tüm odaların kir durumunu.
+• Neden BFS? Eşit maliyetli komşu hareketlerde en yakın kirli odaya en kısa yolu buluyor.
+• Bütün tur en kısa mı? Garanti değil; her aşamada en yakın kirli odayı seçiyor.
+• Başlangıçta hepsi temizse? Hareket etmeden duruyor.
+• 5 oda kare değilse? Son satırda eksik hücre bırakılıyor; eksik hücre oda sayılmıyor.
+• Neden iki durum hesabı var? Yönergedeki hesap ile standart tam ortam durum tanımı farklı.
+
+ÖĞRENME SIRASI
+Önce RobotModel.__init__, done ve step'i oku; sonra neighbors ve make_plan'e geç.
+Arayüz kodunu en son incele. Tek adım düğmesiyle kodun etkisini gözlemle.

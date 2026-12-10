@@ -27,7 +27,7 @@ YEMEK_PUANI = 10
 ENERJI_PUANI = 50
 HAYALET_PUANI = 100
 HAREKET_BEDELI = -1
-ENERJI_SURESI = 12
+ENERJI_SURESI = 12  # Topun alindigi hamle + sonraki 12 gecerli hamle.
 HAYALET_HAREKET_ARALIGI = 3
 RASTGELELIK_TOHUMU = 2026  # Fallback; gercek karsilastirmada yeni tohum secilir.
 AI_HIZI_MS = 150              # Yalnizca gorsel oynatis hizi; oyun puanini etkilemez.
@@ -254,6 +254,7 @@ class UtilityBasedAgent:
       + 120 * gucluyken ayni karede hayalet yakalama
       + 35/(1 + d_yemek): BFS ile en yakin yemege yaklasma
       + 95/(1 + d_enerji): gucsuzken enerji topuna yaklasma
+        (gucluyken katsayi 35; hedefteki enerji aninda hesaba katilir)
       + 14/(1 + d_hayalet): gucluyken hayalet yakalama sansi
       - 250: kesin olum riski (hayaletin o karede olmasi / kirmizinin gelmesi)
       - 160*p: mavi hayaletin bir sonraki hamlede o kareye gelme olasiligi
@@ -282,12 +283,14 @@ class UtilityBasedAgent:
         canli = [(i, h) for i, h in enumerate(oyun.hayaletler)
                  if h["bekleme"] == 0]
         gelecek_hayalet_adimi = ((oyun.hamle + 1) % HAYALET_HAREKET_ARALIGI == 0)
-        guclu = oyun.guc > 0
         adaylar = {}
         for yon, (dr, dc, _aci) in YONLER.items():
             hedef = (p[0] + dr, p[1] + dc)
             if not gecerli_konum(hedef):
                 continue
+            # Enerji, hedef karedeki carpismadan ONCE etkinlesir.
+            guclu = oyun.guc > 0 or hedef in oyun.enerjiler
+            kalan_guc = ENERJI_SURESI if hedef in oyun.enerjiler else oyun.guc
             mesafeler = bfs_mesafeleri(hedef)
             kalan_yemek = oyun.yemekler - {hedef}
             kalan_enerji = oyun.enerjiler - {hedef}
@@ -309,7 +312,7 @@ class UtilityBasedAgent:
                                   for _, h in canli]
             yakin_hayalet = min(hayalet_uzakliklari, default=999)
             parcalar["hayalet_hedefi"] = (
-                14.0 / (1 + yakin_hayalet) if guclu and yakin_hayalet < oyun.guc
+                14.0 / (1 + yakin_hayalet) if guclu and yakin_hayalet < kalan_guc
                 else 0.0)
 
             kesin_carpisma = any(hedef == h["konum"] for _, h in canli)

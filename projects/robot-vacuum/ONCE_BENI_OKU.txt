@@ -1,0 +1,40 @@
+ROBOT SÜPÜRGE PROJESİ — KULLANIM
+
+1. İndirdiğin ZIP dosyasına sağ tıkla → Tümünü ayıkla.
+2. Ayıklanan Robot_Supurge_Projesi klasörünü aç.
+3. BASLAT.bat dosyasına çift tıkla. Robotun görsel ekranı açılır.
+   Python bilgisayarda kurulu olmalıdır. Ek paket veya internet gerekmez.
+
+Alternatif: IDLE → File → Open → robot_supurge.py → Run → Run Module.
+Bu projedeki robot_supurge.py dosyasını seç; eski v2 dosyasını açma.
+
+EKRANDA NE YAPACAĞIM?
+• Oda sayısını yaz (1–400). Bu sınır arayüzün okunabilirliği içindir.
+• Başlangıç türü: rastgele / kirli / temiz.
+• Yeni ortam: girdiğin ayarlarla ortamı yeniden kurar, önceki koşuyu sıfırlar.
+• Tohum: aynı sayı ve aynı ayarlar aynı başlangıcı üretir. Farklı dağılım için değiştir.
+• Başlamadan önce kutulara tıklayarak odaları kirletip temizleyebilirsin.
+• Başlat: robot otomatik çalışır. Duraklat: bekler. Başlat: devam eder.
+• Tek adım: bir hareket veya bir otomatik temizlik işlemi gerçekleştirir.
+• Adım aralığı: yalnızca animasyonun hızıdır; robotun yolunu değiştirmez.
+• Kayıtları kaydet: JSON seçersen özet + tüm önce/sonra durumlarını kaydeder.
+  CSV seçersen işlem tablosunu kaydeder. CSV Excel ile açılabilir.
+• Büyük ortamlarda sağdaki kaydırma çubuğunu kullan.
+
+İLK DENEME
+12 oda, tohum 42, rastgele → Yeni ortam → Tek adım → Başlat.
+En sonda 'HEDEF TAMAMLANDI' ve 'Kalan kirli: 0' görünmelidir.
+İkinci deneme: 'temiz' → Yeni ortam. Robot hareket etmeden bitirmelidir.
+Üçüncü deneme: 5 oda → 'kirli' → Yeni ortam → Başlat.
+Son satırdaki eksik kutu bir oda değildir; robot oraya gidemez.
+
+TESLİM
+Robot_Supurge_Teslim.zip dosyası kaynak kodları ve açıklamaları içerir.
+LMS'ye yüklemeden önce kendi bilgisayarında yukarıdaki denemeleri yap.
+PROJE_ACIKLAMASI.md dosyası tasarımı ve yönergedeki varsayımları açıklar.
+Kodları anlamak için KODU_ANLAMA.txt dosyasını oku.
+
+SORUN OLURSA
+BASLAT.bat hata olursa pencereyi açık tutar. Hata metnini kopyala.
+IDLE'den çalıştırırken kodu Shell'e yapıştırma; dosyayı File → Open ile aç.
+Bu sürümde oda sayısı siyah ekrana değil görsel ekrandaki kutuya yazılır.

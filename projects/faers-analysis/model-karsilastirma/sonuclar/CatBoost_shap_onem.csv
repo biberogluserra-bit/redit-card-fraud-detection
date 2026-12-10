@@ -1,0 +1,9 @@
+feature,mean_abs_shap
+country_clean,1.3649857797641047
+age_years,0.37874473267782977
+route_clean,0.2562748764564432
+receive_year,0.2342339915074661
+drug_group,0.153578053986319
+indication_group,0.12440989671601939
+sex_clean,0.09109072518392358
+age_missing,0.0

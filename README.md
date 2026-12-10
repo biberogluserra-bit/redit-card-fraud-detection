@@ -1,5 +1,7 @@
 # Aşırı Dengesiz Veride Kredi Kartı Dolandırıcılığı Tespiti
 
+[Yedi projenin dosyalarına ve çalıştırma yönergelerine git](projects/README.md)
+
 **Deney durumu:** Kullanıcının sağladığı creditcard.csv ile altı yöntemin beş tekrarı ve final test değerlendirmesi tamamlandı. [7. hafta ara raporu](reports/7_hafta_ara_raporu.md), [sonuç tablosu](reports/sonuc_tablosu.csv) ve [kaynak listesi](reports/kaynak_dogrulama.md) hazırdır.
 
 ## Google Colab'de tek seferde çalıştırma

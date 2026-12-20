@@ -2,7 +2,7 @@
 
 [Colab defteri](Fraud_Project_Colab.ipynb) · [Deney kodu](code/) · [Sonuçlar](results/) · [Final makalesi](reports/Sevim_Serra_Biberoglu_Final_Makale.pdf) · [Sunum](reports/Kredi_Karti_Dolandiricilik_Sunum_v3.pptx)
 
-**Deney durumu:** Kullanıcının sağladığı creditcard.csv ile altı yöntemin beş tekrarı ve final test değerlendirmesi tamamlandı. [7. hafta ara raporu](reports/7_hafta_ara_raporu.md), [sonuç tablosu](reports/sonuc_tablosu.csv) ve [kaynak listesi](reports/kaynak_dogrulama.md) hazırdır.
+**Deney durumu:** creditcard.csv verisiyle altı yöntemin beş tekrarı ve final test değerlendirmesi tamamlandı. [7. hafta ara raporu](reports/7_hafta_ara_raporu.md), [sonuç tablosu](reports/sonuc_tablosu.csv) ve [kaynak listesi](reports/kaynak_dogrulama.md) hazırdır.
 
 ## Google Colab'de tek seferde çalıştırma
 `Fraud_Project_Colab.ipynb` defterini Google Colab'e yükle, hücreleri sırayla çalıştır. Sistem OpenML #1597'yi indirir, deneyleri yürütür ve çıktıları zip olarak paketler.
@@ -37,7 +37,7 @@ Beş tekrar tam 5 katlı çapraz doğrulama değildir: beş farklı tohumla geli
 - `--smoke-test` sadece sentetik veride kod çalışırlığını sınar; gerçek deney yerine geçmez.
 
 ## Bilimsel etik ve kullanım
-Hoca yönergesindeki üretken yapay zekâ sınırlamasına uy. Hazırlanan metinler düzenlenebilir taslaktır; bilimsel yorumları, 15 tam metin makaleyi ve kodun sonuçlarını şahsen doğrula. Nihai rapora yapay zekâ kullanım beyanı ekle. Son bildiri, gerçek deney tabloları ve üretken yapay zekâ kullanım beyanı içerir.
+Son bildiri, gerçek deney tabloları ve dersin yönergesine uygun üretken yapay zekâ kullanım beyanı içerir.
 
 ## Kaynak ve atıf
 OpenML #1597: https://www.openml.org/d/1597 . Orijinal veri: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud . Dataset citation: Dal Pozzolo et al. (2015), Calibrating Probability with Undersampling for Unbalanced Classification. Kaynak matrisi DOI bağlantılarını içerir.
